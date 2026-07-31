@@ -19,3 +19,9 @@
 - [Java SDK 25](https://www.oracle.com/java/technologies/downloads/#java25)
 - [Java SDK 21](https://www.oracle.com/java/technologies/downloads/#java21): Mais leve
 <img src="https://images.vexels.com/media/users/3/166401/isolated/preview/b82aa7ac3f736dd78570dd3fa3fa9e24-java-programming-language-icon.png" width="64" height="64" valign="middle">
+
+## Atalhos
+- Ctrl + C : Copiar
+- Ctrl + V : Colar
+- Ctrl + A : Copiar tudo
+- Ctrl + Z : Desfazer
