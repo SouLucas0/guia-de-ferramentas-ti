@@ -1,5 +1,5 @@
-# guia-de-ferramentas-ti
-O kit essencial de ferramentas, utilitários e dicas para sobreviver aos primeiros semestres de TI.
+<h1 align="center"> Guia de Ferramentas TI </h1>
+<h2 align="center"> O kit essencial de ferramentas, utilitários e dicas para sobreviver aos primeiros semestres de TI. </h2>
 
 ## Linguagens utilizadas :books:
 
