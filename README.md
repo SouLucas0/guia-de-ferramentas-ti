@@ -9,6 +9,15 @@
 - [VS CODE](https://code.visualstudio.com/)
 <img src="https://upload.wikimedia.org/wikipedia/commons/f/f3/Visual_Studio_Code_0.10.1_icon.png" width="64" height="64" valign="middle">
 
+- [Lucid Chart (Diagramas)](https://lucid.co/pt/lucidchart?km_CPC_AdGroupID=59412156898&km_CPC_CampaignId=1500131167&km_CPC_Country=9047788&km_CPC_Creative=519348894957&km_CPC_Device=c&km_CPC_Keyword=lucid%20chart&km_CPC_MatchType=e&km_CPC_Network=g&km_CPC_TargetID=kwd-55720648523)
+<img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQL7b9P_feX1yThfg-k6-N0TyGHKMa5a7YusA&s" width="64" height="64" valign="middle">
+
+- [Figma (Prototipação)](https://www.figma.com/pt-br/)
+<img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT9IQCea8hSpiYjBajC-OQu3h1fXr4qesFAog&s" width="64" height="64" valign="middle">
+
+- [Gemini (IA)](https://gemini.google.com/app?hl=pt-BR)
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/1/1d/Google_Gemini_icon_2025.svg/960px-Google_Gemini_icon_2025.svg.png" width="64" height="64" valign="middle">
+
 ## Linguagens utilizadas :books:
 
 - [Portugol](https://univali-lite.github.io/Portugol-Studio/)
