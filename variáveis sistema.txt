@@ -1,0 +1,21 @@
+# Definir variável de ambiente (Compilador C)
+
+1. Copie o caminho da pasta 'bin' na instalação do MinGW (ex: C:\MinGW\bin).
+2. Pesquise por "Variáveis de Ambiente" no menu Iniciar do Windows e abra as configurações do sistema.
+3. Clique no botão Variáveis de Ambiente....
+4. Em Variáveis do Sistema, selecione a variável Path e clique em Editar.
+5. Clique em Novo, cole o caminho do MinGW (C:\MinGW\bin) e clique em OK em todas as janelas.
+6. Reinicie o terminal para aplicar as alterações.
+
+# Definir variável de ambiente (JAVA)
+
+Copiar o caminho do JDK: (ex: C:\Program Files\Java\jdk-17)
+Abrir as Variáveis de Ambiente -> "Editar as variáveis de ambiente do sistema"
+
+#Em Variáveis do Sistema -> Novo
+Nome da variável: JAVA_HOME
+Valor da variável: cole o caminho da pasta do JDK (ex: C:\Program Files\Java\jdk-17)
+
+# Ainda em Variáveis do Sistema, selecione a variável Path e Editar
+Clique em Novo e digite: %JAVA_HOME%\bin
+Clique em OK em todas as janelas abertas para salvar.

@@ -1,0 +1,16 @@
+#Linguagem C
+# Compilar (gera o executável 'media')
+gcc media.c -o media
+
+# Rodar (no Linux / macOS / Git Bash)
+./programa
+
+# Rodar (no Windows CMD / PowerShell)
+.\programa.exe
+
+#Linguagem Java
+# Compilar (gera o arquivo Main.class)
+javac Main.java
+
+# Rodar a classe compilada
+java Main
